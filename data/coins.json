@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T01:52:26.030Z",
+  "generated_at": "2026-12-16T16:39:59.884Z",
   "coin_count": 50,
   "coins": [
     {
       "rank": 2,
       "name": "Tether",
       "ticker": "USDT",
-      "mcap": 171.7106,
+      "mcap": 171.5371,
       "year": 2014,
       "growth": -8,
       "issuer": "Tether",
@@ -17,7 +17,7 @@
       "rank": 4,
       "name": "USDC",
       "ticker": "USDC",
-      "mcap": 68.984,
+      "mcap": 69.0024,
       "year": 2018,
       "growth": -8,
       "issuer": "Circle",
@@ -28,7 +28,7 @@
       "rank": 13,
       "name": "USDS",
       "ticker": "USDS",
-      "mcap": 7.4268,
+      "mcap": 7.4258,
       "year": 2024,
       "growth": -28,
       "issuer": "Sky / MakerDAO",
@@ -39,7 +39,7 @@
       "rank": 18,
       "name": "Ethena USDe",
       "ticker": "USDE",
-      "mcap": 4.75,
+      "mcap": 4.7499,
       "year": 2024,
       "growth": 6,
       "issuer": "Ethena",
@@ -50,7 +50,7 @@
       "rank": 20,
       "name": "Dai",
       "ticker": "DAI",
-      "mcap": 4.1979,
+      "mcap": 4.2046,
       "year": 2017,
       "growth": 1,
       "issuer": "Sky / MakerDAO",
@@ -58,12 +58,12 @@
       "id": "dai"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "name": "Ripple USD",
       "ticker": "RLUSD",
-      "mcap": 2.9137,
+      "mcap": 2.8773,
       "year": 2024,
-      "growth": 79,
+      "growth": 77,
       "issuer": "Ripple",
       "image": "https://coin-images.coingecko.com/coins/images/39651/large/RLUSD_200x200_%281%29.png?1727376633",
       "id": "ripple-usd"
@@ -72,7 +72,7 @@
       "rank": 28,
       "name": "Global Dollar",
       "ticker": "USDG",
-      "mcap": 2.5863,
+      "mcap": 2.577,
       "year": 2024,
       "growth": -8,
       "issuer": "Paxos",
@@ -80,10 +80,10 @@
       "id": "global-dollar"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "PayPal USD",
       "ticker": "PYUSD",
-      "mcap": 2.5136,
+      "mcap": 2.5216,
       "year": 2023,
       "growth": -9,
       "issuer": "PayPal / Paxos",
@@ -94,9 +94,9 @@
       "rank": 39,
       "name": "USD1",
       "ticker": "USD1",
-      "mcap": 2.0398,
+      "mcap": 2.0096,
       "year": 2025,
-      "growth": -57,
+      "growth": -58,
       "issuer": "World Liberty Fi",
       "image": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
       "id": "usd1-wlfi"
@@ -105,9 +105,9 @@
       "rank": 42,
       "name": "United Stables",
       "ticker": "U",
-      "mcap": 1.7424,
+      "mcap": 1.7472,
       "year": 2026,
-      "growth": 72,
+      "growth": 73,
       "issuer": "—",
       "image": "https://coin-images.coingecko.com/coins/images/71157/large/united-stables-logo.jpg?1766061640",
       "id": "united-stables"
@@ -116,7 +116,7 @@
       "rank": 48,
       "name": "Open USD",
       "ticker": "OUSD",
-      "mcap": 1.5021,
+      "mcap": 1.5097,
       "year": 2026,
       "growth": null,
       "issuer": "—",
@@ -127,7 +127,7 @@
       "rank": 49,
       "name": "Falcon USD",
       "ticker": "USDF",
-      "mcap": 1.5003,
+      "mcap": 1.5007,
       "year": 2025,
       "growth": 3,
       "issuer": "Falcon Finance",
@@ -138,18 +138,18 @@
       "rank": 51,
       "name": "USDD",
       "ticker": "USDD",
-      "mcap": 1.4523,
+      "mcap": 1.4353,
       "year": 2022,
-      "growth": 6,
+      "growth": 5,
       "issuer": "Tron DAO",
       "image": "https://coin-images.coingecko.com/coins/images/25380/large/UUSD.jpg?1696524513",
       "id": "usdd"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "BFUSD",
       "ticker": "BFUSD",
-      "mcap": 1.3179,
+      "mcap": 1.318,
       "year": 2024,
       "growth": 0,
       "issuer": "Binance",
@@ -157,10 +157,10 @@
       "id": "bfusd"
     },
     {
-      "rank": 59,
+      "rank": 57,
       "name": "USDGO",
       "ticker": "USDGO",
-      "mcap": 1.1758,
+      "mcap": 1.2131,
       "year": 2026,
       "growth": null,
       "issuer": "—",
@@ -168,10 +168,10 @@
       "id": "usdgo"
     },
     {
-      "rank": 74,
+      "rank": 72,
       "name": "SoFiUSD",
       "ticker": "SOFID",
-      "mcap": 0.7103,
+      "mcap": 0.7118,
       "year": 2026,
       "growth": null,
       "issuer": "—",
@@ -179,10 +179,10 @@
       "id": "sofiusd"
     },
     {
-      "rank": 75,
+      "rank": 73,
       "name": "GHO",
       "ticker": "GHO",
-      "mcap": 0.7091,
+      "mcap": 0.7092,
       "year": 2023,
       "growth": 19,
       "issuer": "Aave",
@@ -190,10 +190,10 @@
       "id": "gho"
     },
     {
-      "rank": 89,
+      "rank": 86,
       "name": "Usual USD",
       "ticker": "USD0",
-      "mcap": 0.5345,
+      "mcap": 0.5342,
       "year": 2024,
       "growth": -3,
       "issuer": "Usual",
@@ -204,15 +204,15 @@
       "rank": 90,
       "name": "EURC",
       "ticker": "EURC",
-      "mcap": 0.5231,
+      "mcap": 0.5157,
       "year": 2022,
-      "growth": 20,
+      "growth": 18,
       "issuer": "Circle",
       "image": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705",
       "id": "euro-coin"
     },
     {
-      "rank": 93,
+      "rank": 91,
       "name": "TrueUSD",
       "ticker": "TUSD",
       "mcap": 0.4936,
@@ -237,7 +237,7 @@
       "rank": 22,
       "name": "Binance-Peg BUSD",
       "ticker": "BUSD",
-      "mcap": 0.2827,
+      "mcap": 0.2832,
       "year": 2020,
       "growth": 0,
       "issuer": "Binance / Paxos",
@@ -245,21 +245,10 @@
       "id": "binance-peg-busd"
     },
     {
-      "rank": 121,
-      "name": "apxUSD",
-      "ticker": "APXUSD",
-      "mcap": 0.2566,
-      "year": 2026,
-      "growth": -27,
-      "issuer": "—",
-      "image": "https://coin-images.coingecko.com/coins/images/102172243/large/apxUSD.png?1772448502",
-      "id": "apxusd"
-    },
-    {
       "rank": 122,
       "name": "First Digital USD",
       "ticker": "FDUSD",
-      "mcap": 0.2535,
+      "mcap": 0.2532,
       "year": 2023,
       "growth": -28,
       "issuer": "First Digital",
@@ -267,10 +256,21 @@
       "id": "first-digital-usd"
     },
     {
-      "rank": 131,
+      "rank": 125,
+      "name": "apxUSD",
+      "ticker": "APXUSD",
+      "mcap": 0.2478,
+      "year": 2026,
+      "growth": -29,
+      "issuer": "—",
+      "image": "https://coin-images.coingecko.com/coins/images/102172243/large/apxUSD.png?1772448502",
+      "id": "apxusd"
+    },
+    {
+      "rank": 130,
       "name": "Legacy Frax Dollar",
       "ticker": "FRAX",
-      "mcap": 0.2175,
+      "mcap": 0.2172,
       "year": 2020,
       "growth": -9,
       "issuer": "Frax Finance",
@@ -278,7 +278,7 @@
       "id": "frax"
     },
     {
-      "rank": 133,
+      "rank": 132,
       "name": "USAT",
       "ticker": "USAT",
       "mcap": 0.2145,
@@ -289,7 +289,7 @@
       "id": "usa"
     },
     {
-      "rank": 144,
+      "rank": 142,
       "name": "YLDS",
       "ticker": "YLDS",
       "mcap": 0.1887,
@@ -300,7 +300,7 @@
       "id": "ylds"
     },
     {
-      "rank": 146,
+      "rank": 144,
       "name": "USX",
       "ticker": "USX",
       "mcap": 0.1851,
@@ -311,12 +311,12 @@
       "id": "usx"
     },
     {
-      "rank": 147,
+      "rank": 146,
       "name": "EUR CoinVertible",
       "ticker": "EURCV",
-      "mcap": 0.1838,
+      "mcap": 0.1824,
       "year": 2026,
-      "growth": 36,
+      "growth": 35,
       "issuer": "—",
       "image": "https://coin-images.coingecko.com/coins/images/33415/large/eurcv_%281%29.png?1701752017",
       "id": "societe-generale-forge-eurcv"
@@ -336,7 +336,7 @@
       "rank": 160,
       "name": "Re Protocol reUSD",
       "ticker": "REUSD",
-      "mcap": 0.1615,
+      "mcap": 0.1609,
       "year": 2026,
       "growth": -7,
       "issuer": "—",
@@ -347,23 +347,12 @@
       "rank": 168,
       "name": "GUSD",
       "ticker": "GUSD",
-      "mcap": 0.1495,
+      "mcap": 0.1494,
       "year": 2024,
       "growth": 0,
       "issuer": "Gemini",
       "image": "https://coin-images.coingecko.com/coins/images/68725/large/gusd-logo.jpeg?1757681286",
       "id": "gusd"
-    },
-    {
-      "rank": 176,
-      "name": "AllUnity CHF",
-      "ticker": "CHFAU",
-      "mcap": 0.14,
-      "year": 2026,
-      "growth": null,
-      "issuer": "—",
-      "image": "https://coin-images.coingecko.com/coins/images/102172300/large/CHFAU_red.png?1782278502",
-      "id": "allunity-chf"
     },
     {
       "rank": 179,
@@ -377,21 +366,10 @@
       "id": "cash-4"
     },
     {
-      "rank": 182,
-      "name": "AUSD",
-      "ticker": "AUSD",
-      "mcap": 0.136,
-      "year": 2024,
-      "growth": 0,
-      "issuer": "Agora",
-      "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132",
-      "id": "agora-dollar"
-    },
-    {
-      "rank": 191,
+      "rank": 190,
       "name": "crvUSD",
       "ticker": "CRVUSD",
-      "mcap": 0.1248,
+      "mcap": 0.1249,
       "year": 2023,
       "growth": -40,
       "issuer": "Curve Finance",
@@ -399,10 +377,10 @@
       "id": "crvusd"
     },
     {
-      "rank": 192,
+      "rank": 191,
       "name": "JPYSC",
       "ticker": "JPYSC",
-      "mcap": 0.1246,
+      "mcap": 0.1243,
       "year": 2026,
       "growth": null,
       "issuer": "—",
@@ -410,21 +388,32 @@
       "id": "jpysc"
     },
     {
-      "rank": 195,
+      "rank": 194,
       "name": "Aster USDF",
       "ticker": "USDF",
-      "mcap": 0.1207,
+      "mcap": 0.1217,
       "year": 2024,
-      "growth": 5,
+      "growth": 6,
       "issuer": "Astherus",
       "image": "https://coin-images.coingecko.com/coins/images/54133/large/USDF_LOGO.png?1738393978",
       "id": "astherus-usdf"
     },
     {
-      "rank": 225,
+      "rank": 196,
+      "name": "AUSD",
+      "ticker": "AUSD",
+      "mcap": 0.1204,
+      "year": 2024,
+      "growth": -12,
+      "issuer": "Agora",
+      "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132",
+      "id": "agora-dollar"
+    },
+    {
+      "rank": 224,
       "name": "Unity USD",
       "ticker": "UUSD",
-      "mcap": 0.0999,
+      "mcap": 0.0998,
       "year": 2026,
       "growth": 0,
       "issuer": "—",
@@ -432,21 +421,21 @@
       "id": "unity-usd"
     },
     {
-      "rank": 247,
-      "name": "Avant USD",
-      "ticker": "AVUSD",
-      "mcap": 0.0866,
-      "year": 2024,
-      "growth": -17,
-      "issuer": "Avant",
-      "image": "https://coin-images.coingecko.com/coins/images/53527/large/token-avusd.png?1736579003",
-      "id": "avant-usd"
+      "rank": 233,
+      "name": "AllUnity CHF",
+      "ticker": "CHFAU",
+      "mcap": 0.0929,
+      "year": 2026,
+      "growth": null,
+      "issuer": "—",
+      "image": "https://coin-images.coingecko.com/coins/images/102172300/large/CHFAU_red.png?1782278502",
+      "id": "allunity-chf"
     },
     {
-      "rank": 246,
+      "rank": 242,
       "name": "JPY Coin",
       "ticker": "JPYC",
-      "mcap": 0.0866,
+      "mcap": 0.0865,
       "year": 2026,
       "growth": 326,
       "issuer": "—",
@@ -454,18 +443,29 @@
       "id": "jpycoin"
     },
     {
-      "rank": 248,
+      "rank": 245,
       "name": "USD.infra",
       "ticker": "USD.INFRA",
       "mcap": 0.0857,
       "year": 2026,
-      "growth": -8568153664,
+      "growth": -8573918097,
       "issuer": "—",
       "image": "https://coin-images.coingecko.com/coins/images/102178896/large/USD.infra_Circle_Dark_BG.png?1790620647",
       "id": "usd-infra"
     },
     {
-      "rank": 253,
+      "rank": 247,
+      "name": "Avant USD",
+      "ticker": "AVUSD",
+      "mcap": 0.0854,
+      "year": 2024,
+      "growth": -18,
+      "issuer": "Avant",
+      "image": "https://coin-images.coingecko.com/coins/images/53527/large/token-avusd.png?1736579003",
+      "id": "avant-usd"
+    },
+    {
+      "rank": 250,
       "name": "Frax USD",
       "ticker": "FRXUSD",
       "mcap": 0.0844,
@@ -476,18 +476,7 @@
       "id": "frax-usd"
     },
     {
-      "rank": 274,
-      "name": "USDA",
-      "ticker": "USDA",
-      "mcap": 0.0753,
-      "year": 2025,
-      "growth": -12,
-      "issuer": "—",
-      "image": "https://coin-images.coingecko.com/coins/images/68094/large/IMG_0632.jpeg?1754724345",
-      "id": "usda-3"
-    },
-    {
-      "rank": 276,
+      "rank": 272,
       "name": "Felix feUSD",
       "ticker": "FEUSD",
       "mcap": 0.075,
@@ -498,10 +487,21 @@
       "id": "felix-feusd"
     },
     {
-      "rank": 277,
+      "rank": 273,
+      "name": "USDA",
+      "ticker": "USDA",
+      "mcap": 0.0748,
+      "year": 2025,
+      "growth": -13,
+      "issuer": "—",
+      "image": "https://coin-images.coingecko.com/coins/images/68094/large/IMG_0632.jpeg?1754724345",
+      "id": "usda-3"
+    },
+    {
+      "rank": 276,
       "name": "Cygnus Finance Global USD",
       "ticker": "CGUSD",
-      "mcap": 0.0745,
+      "mcap": 0.0743,
       "year": 2026,
       "growth": -1,
       "issuer": "—",
@@ -509,10 +509,10 @@
       "id": "cygnus-finance-global-usd"
     },
     {
-      "rank": 278,
+      "rank": 277,
       "name": "Lista USD",
       "ticker": "LISUSD",
-      "mcap": 0.0741,
+      "mcap": 0.0742,
       "year": 2026,
       "growth": -1,
       "issuer": "—",
@@ -520,10 +520,10 @@
       "id": "helio-protocol-hay"
     },
     {
-      "rank": 283,
+      "rank": 282,
       "name": "Saturn Dollar",
       "ticker": "USDAT",
-      "mcap": 0.0712,
+      "mcap": 0.0713,
       "year": 2026,
       "growth": -38,
       "issuer": "—",
@@ -531,26 +531,26 @@
       "id": "saturn-dollar"
     },
     {
-      "rank": 292,
+      "rank": 297,
       "name": "Ondo U.S. Dollar Token",
       "ticker": "USDON",
-      "mcap": 0.0676,
+      "mcap": 0.0653,
       "year": 2026,
-      "growth": -4,
+      "growth": -7,
       "issuer": "—",
       "image": "https://coin-images.coingecko.com/coins/images/68688/large/usdon_160x160.png?1756268513",
       "id": "ondo-u-s-dollar-token"
     },
     {
-      "rank": 301,
-      "name": "USDsui",
-      "ticker": "USDSUI",
-      "mcap": 0.0646,
+      "rank": 298,
+      "name": "BRLA Digital BRLA",
+      "ticker": "BRLA",
+      "mcap": 0.0651,
       "year": 2026,
-      "growth": null,
+      "growth": 9,
       "issuer": "—",
-      "image": "https://coin-images.coingecko.com/coins/images/70675/large/usdsui.png?1772769756",
-      "id": "usdsui"
+      "image": "https://coin-images.coingecko.com/coins/images/40062/large/IconGreen400.png?1725459580",
+      "id": "brla-digital-brla"
     }
   ]
 }
